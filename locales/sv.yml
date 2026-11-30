@@ -5,3 +5,33 @@
 # https://translate.discourse.org/
 
 sv:
+  theme_metadata:
+    settings:
+      links:
+        description: Textlänkar som visas i sidhuvudet
+        schema:
+          properties:
+            text:
+              label: Text
+              description: Texten som visas för länken
+            url:
+              label: URL
+              description: Länkens URL
+            target:
+              label: Mål
+              description: Attributet target för länken
+      icons:
+        description: Ikonlänkar som visas i sidhuvudet
+        schema:
+          properties:
+            icon_name:
+              label: Ikon
+              description: Namnet på Font Awesome 6-ikonen som ska visas för länken
+            url:
+              label: URL
+              description: Länkens URL
+            target:
+              label: Mål
+              description: Attributet target för länken
+      custom_font_awesome_icons: Lista över Font Awesome 6-ikoner som används i temakomponenten
+      show_bar_on_mobile: När det här alternativet är aktiverat visas datorversionen av sidhuvudsfältet även på mobila enheter
